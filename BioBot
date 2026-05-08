@@ -1,0 +1,19 @@
+import discord
+from discord.ext import commands
+import requests
+import os
+import random
+import nest_asyncio
+
+nest_asyncio.apply()
+
+intents = discord.Intents.default()
+intents. message_content = True
+
+bot = commands.Bot(command_prefix='$', intents=intents)
+
+@bot.event
+async def Ola():
+  print('Prazer, eu me chamo BioBot e eu sou um bot sustentável criado para incentivar práticas ecológicas, conscientização ambiental e ações que ajudam o planeta.')
+
+bot.run('')
